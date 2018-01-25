@@ -1,5 +1,6 @@
 Welcome to the Java-OOP-Tutorial wiki!
-private LocalDateTime convertStringToDateISO(String dateStr) {
+
+        private LocalDateTime convertStringToDateISO(String dateStr) {
 		DateTimeFormatter format = DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'");
 		LocalDateTime result = LocalDateTime.parse(dateStr, format);
 		return result;
